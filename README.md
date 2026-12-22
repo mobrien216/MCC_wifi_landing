@@ -15,7 +15,7 @@ Search `index.html` for `JOIN LINK`. The button goes to https://tcfgivingplatfor
 
 ## Guest Wi-Fi setup
 
-Show the page after guests connect. If it appears before they are online, the network must allow `tcfgivingplatform.org` and `clevelandfoundation.org`, or the links will not open.
+Show the page only after guests connect, because it tells them "you are connected." If it appears before they are online, that message is wrong and the links may not open.
 
 ## Before launch
 
